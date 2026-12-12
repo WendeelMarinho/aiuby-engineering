@@ -24,6 +24,12 @@
 
 # Aiuby AI Engineering
 
+> **Este repositório é um kit de código aberto, não o produto da AIUBY.** Ele instala agentes, skills, regras e
+> hooks em ferramentas de código como Claude Code e Codex. A **AIUBY** é uma plataforma brasileira de engenharia de
+> software que reúne CI/CD e Compute numa conta só: pipelines com portões e importador do GitHub Actions, e
+> aplicações em CPU e GPU com canary, rollback e réplicas que escalam a zero. Veja [aiuby.com](https://aiuby.com/pt-br).
+> A CLI da plataforma é a [`@aiuby-ia/cli`](https://www.npmjs.com/package/@aiuby-ia/cli).
+
 **Agentes conseguem escrever código. A Aiuby os transforma em um sistema de engenharia.**
 
 A **Aiuby AI Engineering** é uma fundação de engenharia AI-native para planejar, construir, revisar, verificar, proteger, documentar e melhorar continuamente sistemas de software com agentes inteligentes.
@@ -636,13 +642,13 @@ A Aiuby AI Engineering foi projetada para se tornar a fundação de engenharia d
 
 ### Aiuby
 
-Empresa e organização de engenharia responsável por desenvolver sistemas AI-native, métodos de implementação, produtos, integrações e capacidades de transformação empresarial.
+Empresa por trás deste kit e da plataforma AIUBY: CI/CD e Compute numa conta só, com segurança, incidentes, custos, testes e agentes de IA como módulos da mesma plataforma.
 
 - Site: [aiuby.com](https://aiuby.com)
 
-### Aiuby CLI
+### CLI do kit
 
-Futura superfície de controle por linha de comando para instalar, configurar, inspecionar, avaliar e operar as capacidades de engenharia da Aiuby em diferentes projetos e harnesses.
+Não confundir com a CLI da plataforma, [`@aiuby-ia/cli`](https://www.npmjs.com/package/@aiuby-ia/cli). Futura superfície de controle por linha de comando para instalar, configurar, inspecionar, avaliar e operar as capacidades de engenharia da Aiuby em diferentes projetos e harnesses.
 
 O repositório atual poderá continuar expondo comandos legados `ecc` durante o período de migração.
 

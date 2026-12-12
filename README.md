@@ -24,6 +24,12 @@
 
 # Aiuby AI Engineering
 
+> **This repository is an open source kit, not the AIUBY product.** It installs agents, skills, rules and hooks
+> into coding tools such as Claude Code and Codex. **AIUBY** itself is a software engineering platform from Brazil
+> that brings CI/CD and Compute together in one account: pipelines with gates and a GitHub Actions importer, plus
+> apps on CPU and GPU with canary, rollback and replicas that scale to zero. See [aiuby.com](https://aiuby.com).
+> The platform CLI is [`@aiuby-ia/cli`](https://www.npmjs.com/package/@aiuby-ia/cli).
+
 **Agents can write code. Aiuby turns them into an engineering system.**
 
 Aiuby AI Engineering is an AI-native engineering foundation for planning, building, reviewing, verifying, securing, documenting, and continuously improving software with intelligent agents.
@@ -741,13 +747,13 @@ Aiuby AI Engineering is intended to become the engineering foundation across the
 
 ### Aiuby
 
-The company and engineering organization responsible for developing AI-native systems, implementation methods, products, integrations, and enterprise transformation capabilities.
+The company behind this kit and the AIUBY platform: CI/CD and Compute in one account, with security, incidents, costs, testing and AI agents as modules of the same platform.
 
 - Website: [aiuby.com](https://aiuby.com)
 
-### Aiuby CLI
+### Kit CLI
 
-The command-line control surface for installing, configuring, inspecting, and operating Aiuby engineering capabilities across projects and harnesses.
+Not to be confused with the platform CLI, [`@aiuby-ia/cli`](https://www.npmjs.com/package/@aiuby-ia/cli). This is the command-line control surface for installing, configuring, inspecting, and operating Aiuby engineering capabilities across projects and harnesses.
 
 ```bash
 aiuby install --profile developer --target claude
